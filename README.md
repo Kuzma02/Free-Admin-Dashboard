@@ -1,6 +1,8 @@
+<h1>Free admin dashboard developed in React.js, Tailwind CSS and TypeScript</h1>
+
 [![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](sponsor.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
 
-<h1>Free admin dashboard developed in React.js, Tailwind CSS and TypeScript</h1>
+[<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/74bfc19a-7f13-4d90-a58e-3ab22587a6bb" />](https://www.kuzmanovicaleksandar.com/en)
 
 <p><b>Free admin dashboard</b> is an open-source admin template designed in Figma and developed in React.js, Tailwind CSS and TypeScript. My goal in this project is to deliver a high-quality and premium design dashboard template by following the best React.js practices. This <b>React admin dashboard</b> is created using advanced React.js design patterns like controlled and uncontrolled components design patterns, custom hooks patterns, layout components patterns, component composition patterns, compound components design patterns and many more… This is mainly an eCommerce dashboard template, but in the future if the repository becomes popular, I will expand it to more niches. The dashboard is completely responsive, and it is available for <b>free download</b>.</p>
 
